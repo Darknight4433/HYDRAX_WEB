@@ -60,6 +60,7 @@ export function TankPumpMonitor({
   const flowRate = node?.flowRate ?? 0;
   const isPumpActive = node?.pumpState === "on" || Boolean(node?.pumpActive);
   const isAuto = (node?.pumpMode ?? "auto") === "auto";
+  const isCalculatedMode = (node?.tankLevelSource ?? "calculated") === "calculated";
   const startPct = node?.pumpStartLevelPercent ?? 20;
   const stopPct = node?.pumpStopLevelPercent ?? 90;
 
